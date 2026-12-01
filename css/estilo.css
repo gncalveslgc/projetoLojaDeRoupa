@@ -31,3 +31,6 @@ header{
     margin: 0 auto;
 }
 
+nav.navbar {
+    background-color: #fff;
+}

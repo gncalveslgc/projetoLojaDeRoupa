@@ -5,7 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coleção</title>
 </head>
-<body>
-    <?php include ('componentes/menu.php'); ?>
+<body style="background-color: #f0f0f0 !important; min-height: 100vh;">
+
+    <?php include_once __DIR__ . '/../componentes/menu.php'; ?>
+
+     <?php include_once __DIR__ . '/../componentes/carrossel.php'; ?>
+
+     <?php include_once __DIR__ . '/../componentes/roupa.php'; ?>
+
+
 </body>
-</html>
