@@ -8,7 +8,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/estilo.css">
-    <title>Clinica Veterinária</title>
+    <title>Login</title>
 </head>
 <body>
     <?php include ('componentes/menu.php'); ?>
@@ -24,11 +24,15 @@
           <label for="exampleMenuFormPassword1" class="form-label">Senha</label>
           <input type="password" class="form-control" id="exampleMenuFormPassword1" placeholder="Sua Senha">
         </div>
-        <div class="vstack gap-2">  
-            <button type="submit" class="btn-solid theme-primary">Fazer Login</button>
- 
+        <div class="login">  
+            <button type="submit" class="btn-solid theme-primary" >Fazer Login</button>
         </div>
+        
       </form>
+      <br>
+      <div class="cadastro" >  
+            <button type="cadastrar" class="btn-solid theme-primary" href="telas/cadastro.php">Cadastrar</button>
+        </div>
     </div>
 </body>
 </html>
